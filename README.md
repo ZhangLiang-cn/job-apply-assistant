@@ -12,7 +12,7 @@
 [![Platform](https://img.shields.io/badge/platform-Chrome%20%7C%20Edge-0078D6?style=flat-square)](https://github.com/ZhangLiang-cn/job-apply-assistant#下载与安装)
 [![Manifest](https://img.shields.io/badge/Manifest-V3-34A853?style=flat-square)](manifest.json)
 [![Mode](https://img.shields.io/badge/mode-演练%20%2F%20实投-8E80ED?style=flat-square)](#运行模式)
-[![License](https://img.shields.io/badge/license-详见说明-6b7785?style=flat-square)](#许可与免责)
+[![License](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)](LICENSE)
 
 [**下载完整 ZIP**](https://github.com/ZhangLiang-cn/job-apply-assistant/archive/refs/heads/main.zip) · [功能](#功能) · [截图](#截图) · [使用说明](#使用说明) · [配置项](#配置项说明) · [AIBOT 系列](#aibot--workbuddy-系列) · [社区](#社区与官网)
 
@@ -156,7 +156,7 @@
 
 批量或自动化操作可能受到招聘平台服务条款限制，也可能引发限流、功能限制或账号处置。本项目与 BOSS直聘、智联招聘、猎聘、前程无忧、鱼泡直聘及其关联公司**无隶属、授权或背书关系**。平台页面结构、按钮文案和规则可能变化，部分适配功能可能失效；本项目不保证持续可用，**不提供验证码、滑块或平台风控绕过能力**。请勿用于虚假申请、骚扰或其他违反平台规则的行为。
 
-当前仓库未附加开源许可证。公开可见不等于自动授予复制、修改、再发布或商用权限；正式开源前应明确选择许可证。
+本仓库原创代码采用 [MIT License](LICENSE)；招聘平台及其页面、商标、接口与数据仍归各自权利人所有，第三方依赖遵循各自许可。
 
 ---
 
@@ -173,6 +173,6 @@
 ## 联系作者
 
 **张亮｜AIBOT · 研发与探索**  
-邮箱：[lightzhangpro@gmail.com](mailto:lightzhangpro@gmail.com)
+邮箱：[578069230zl@gmail.com](mailto:578069230zl@gmail.com)
 
 如有项目使用问题、功能建议、技术交流或合作需求，可通过邮件联系；项目相关问题也可优先提交至本仓库 Issues。
