@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon128.png" width="118" alt="AIBOT · 岗位自动投递助手" />
+<img src="assets/repository-cover.svg" width="100%" alt="AIBOT 开源项目封面" />
 
 # 岗位自动投递助手 · Job Apply Assistant
 
@@ -8,7 +8,7 @@
 
 支持 BOSS直聘 · 智联招聘 · 猎聘 · 前程无忧 51Job · 鱼泡直聘
 
-[![Release](https://img.shields.io/badge/version-v1.2.4-4C8BF5?style=flat-square\&logo=googlechrome\&logoColor=white)](https://github.com/ZhangLiang-cn/job-apply-assistant/releases)
+[![Release](https://img.shields.io/badge/version-v1.2.4-4C8BF5?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/ZhangLiang-cn/job-apply-assistant/releases)
 [![Platform](https://img.shields.io/badge/platform-Chrome%20%7C%20Edge-0078D6?style=flat-square)](https://github.com/ZhangLiang-cn/job-apply-assistant#下载与安装)
 [![Manifest](https://img.shields.io/badge/Manifest-V3-34A853?style=flat-square)](manifest.json)
 [![Mode](https://img.shields.io/badge/mode-演练%20%2F%20实投-8E80ED?style=flat-square)](#运行模式)
@@ -17,6 +17,14 @@
 [**下载完整 ZIP**](https://github.com/ZhangLiang-cn/job-apply-assistant/archive/refs/heads/main.zip) · [功能](#功能) · [截图](#截图) · [使用说明](#使用说明) · [配置项](#配置项说明) · [AIBOT 系列](#aibot--workbuddy-系列) · [社区](#社区与官网)
 
 </div>
+
+---
+
+| 产品形态 | 核心场景 | 获取方式 |
+| :--- | :--- | :--- |
+| Chrome / Edge 浏览器扩展 | 演练、筛选、执行台账 | 可加载源码 ZIP |
+
+[全部开源作品](https://github.com/ZhangLiang-cn?tab=repositories) · [品牌官网](https://www.aibotcn.com) · [技术交流](mailto:578069230zl@gmail.com)
 
 ---
 
